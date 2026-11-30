@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>My Private Meadow | Foxpur Studios</title>
-  <meta name="description" content="My Private Meadow: find parts, build your dream hut, tend your land. Seasons change, weather happens, nothing is urgent. A game you play with a cup of tea." />
+  <meta name="description" content="Explore a peaceful living meadow, build a homestead, discover forgotten patterns, and progress from primitive tools to modern engineering and ancient Lorecraft. In development by Foxpur Studios." />
   <meta name="theme-color" content="#080e05" />
   <style>
     :root{
@@ -77,185 +77,161 @@
     footer .footer-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid rgba(220,240,200,.10);padding-top:16px;}
     @media(max-width:900px){.hero-inner{grid-template-columns:1fr;}.field{grid-column:span 12;}}
     @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 26px));}.nav-shell{border-radius:18px;padding:10px;}}
+
+    .eyebrow{margin:0 0 10px;font:12px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--accent2);}
+    .section-intro{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.65;}
+    .group-title{margin:0 0 12px;font-size:15px;color:var(--accent2);}
+    .grid+.group-title{margin-top:24px;}
+    section{scroll-margin-top:16px;}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+    .meta-row b{text-align:right;}
+    @media(max-width:700px){.grid>.card{grid-column:span 12!important;}.sec-head{flex-direction:column;gap:5px;}.topbar{flex-wrap:wrap;}.nav-shell{align-items:flex-start;}.hero-inner{padding:20px;}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;}}
+
   </style>
 </head>
 <body>
   <canvas id="bgcanvas" aria-hidden="true"></canvas>
   <div class="bg-overlay" aria-hidden="true"></div>
 
-  <header class="wrap">
+
+  <header class="wrap" id="top">
     <div class="topbar">
       <div class="crumbs">
-        <a href="../index.html">← Foxpur Studios</a>
-        <span style="opacity:.6;">/</span>
-        <span>My Private Meadow</span>
+        <a href="../index.html">&larr; Foxpur Studios</a><span aria-hidden="true">/</span><span>My Private Meadow</span>
       </div>
-      <span class="badge">STATUS: IN DEVELOPMENT</span>
+      <span class="badge">IN DEVELOPMENT</span>
     </div>
     <div class="hero">
-      <img src="../images/MyPrivateMeadow.png" alt="My Private Meadow" class="hero-banner" />
+      <img src="../images/MyPrivateMeadow.png" alt="My Private Meadow logo" class="hero-banner" />
       <div class="hero-inner">
         <div>
+          <p class="eyebrow">A peaceful world. A forgotten science.</p>
           <h1 class="title">My Private Meadow</h1>
-          <p class="subtitle">
-            A procedural search-and-build game set in a 2km meadow that's yours alone.
-            Find parts. Follow blueprints. Weather happens. No rush.
-          </p>
+          <p class="subtitle">Build a home in a beautiful, living meadow. Learn to work with nature, uncover fragments of forgotten knowledge, and progress from simple hand tools to advanced machinery and the ancient art of Lorecraft.</p>
+          <p class="subtitle">What begins as a quiet escape from the modern world may become something far more extraordinary.</p>
           <div class="cta-row">
-            <a class="btn primary" href="#about">About the Game</a>
-            <a class="btn warm" href="#how-it-works">How It Works</a>
-            <a class="btn" href="#updates">Updates</a>
-            <a class="btn" href="#contact">Contact</a>
+            <a class="btn primary" href="#about">Discover the Meadow</a>
+            <a class="btn warm" href="#lorecraft">Explore Lorecraft</a>
+            <a class="btn" href="#updates">Development updates</a>
           </div>
         </div>
         <div class="hero-meta">
           <div class="meta-card">
-            <div class="meta-row"><span>Style</span><b>Search &amp; Build / Cosy Sim</b></div>
-            <div class="meta-row"><span>Map size</span><b>2km × 2km</b></div>
-            <div class="meta-row"><span>Pace</span><b>Unhurried</b></div>
-            <div class="meta-row"><span>Studio</span><b>Foxpur Studios</b></div>
+            <div class="meta-row"><span>Genre</span><b>Homesteading &amp; discovery</b></div>
+            <div class="meta-row"><span>Meadow</span><b>Approx. 2 km &times; 2 km</b></div>
+            <div class="meta-row"><span>Platform in development</span><b>Windows PC</b></div>
+            <div class="meta-row"><span>Engine</span><b>Unreal Engine 5</b></div>
           </div>
           <div class="meta-card">
-            <span class="pill"><span class="dot"></span> Procedural meadow each game</span>
-            <span class="pill"><span class="dot"></span> Blueprint discovery system</span>
-            <span class="pill"><span class="dot"></span> Seasons &amp; weather</span>
-            <span class="pill"><span class="dot"></span> Buy, sell &amp; trade parts</span>
-            <span class="pill"><span class="dot"></span> Fire, flood &amp; repair</span>
+            <span class="pill"><span class="dot"></span> Persistent world</span>
+            <span class="pill"><span class="dot"></span> Knowledge &amp; crafting</span>
+            <span class="pill"><span class="dot"></span> Dynamic seasons</span>
+            <span class="pill"><span class="dot"></span> Farming &amp; trade</span>
+            <span class="pill"><span class="dot"></span> No human warfare</span>
           </div>
         </div>
       </div>
-      <div class="sticky-nav">
+      <nav class="sticky-nav" aria-label="Page sections">
         <div class="nav-shell">
           <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#how-it-works">How It Works</a>
-            <a href="#features">Features</a>
-            <a href="#updates">Updates</a>
-            <a href="#contact">Contact</a>
+            <a href="#about">About</a><a href="#how-it-works">Progression</a><a href="#features">Features</a><a href="#lorecraft">Lorecraft</a><a href="#updates">Updates</a><a href="#contact">Contact</a>
           </div>
-          <a class="btn" href="#top" style="padding:8px 12px;" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Top</a>
+          <a class="btn" href="#top" style="padding:8px 12px;">&uarr; Top</a>
         </div>
-      </div>
+      </nav>
     </div>
   </header>
-
   <main class="wrap">
-
     <section id="about">
-      <div class="sec-head"><h2>About</h2><p>A meadow, a stream, a warehouse, and time.</p></div>
+      <div class="sec-head"><h2>Somewhere beyond the ordinary</h2><p>A place to call your own.</p></div>
       <div class="sec-body">
         <div class="grid">
           <div class="card" style="grid-column:span 7;">
-            <h3>Your Meadow. Your Pace.</h3>
-            <p>
-              Every new game generates a fresh meadow — never the same twice. Somewhere on the map there's always a stream. At the bottom of the map, always, is the warehouse: the one fixed point, the place where everything important gets stored.
-              You can't leave the 2km boundary. You don't need to. Everything you need to build your dream hut is out there, somewhere, waiting to be found.
-            </p>
-            <p style="margin-top:10px;">
-              You search the meadow for parts. Parts match blueprints — but blueprints arrive in pieces too, so you might find the components for a chimney before you know you're building one. Some parts don't match anything. Some look identical to parts that do (that long tool handle could be a hoe or a rake — you won't know until you pick it up).
-            </p>
+            <h3>From city streets to a living meadow</h3>
+            <p>In the middle of an ordinary modern city, an unexpected encounter opens a door to another world. Beyond it lies a meadow of rolling hills, streams, woodland and distant mountains. Someone has entrusted you with its care, but the reason is not yet clear.</p>
+            <p style="margin-top:10px;">Begin with modest equipment. Gather materials, make tools, establish a shelter and discover what the land has to offer. With time, a simple homestead can become a place of invention, industry and wonder.</p>
           </div>
           <div class="card" style="grid-column:span 5;">
-            <h3>Easy Play</h3>
-            <p>
-              There's no combat. No experience points. No leaderboard. Seasons change, days pass, weather rolls in. A small fire might damage your build. A flood might rearrange your plans. Animals wander through.
-            </p>
-            <p style="margin-top:10px;">
-              Nothing is permanent damage. Everything can be repaired. The meadow isn't trying to beat you — it's just being a meadow.
-            </p>
+            <h3>Your meadow, your pace</h3>
+            <p>No armies to command, no human enemies to fight, no settlement population to house. There is no conventional victory condition. Explore, build, cultivate and learn at your own pace. The world presents natural challenges and, eventually, unusual magical hazards, but conquest is not the purpose of the game.</p>
           </div>
           <div class="card" style="grid-column:span 12;">
-            <h3>Save Your Meadow, Start a New One</h3>
-            <p>
-              When you're done with a game you can save your meadow and return to it. Or start fresh — new meadow, new blueprint hunt, new hut to imagine. Old saves stay warm and waiting. Nothing gets deleted unless you choose it.
-            </p>
+            <h3>A world that remembers</h3>
+            <p>Your discoveries, structures and persistent resources are part of your meadow. Save your progress and return to what you have built. The current prototype uses seeded resource placement and a persistent landscape; world generation and save systems continue to evolve.</p>
           </div>
         </div>
       </div>
     </section>
-
     <section id="how-it-works">
-      <div class="sec-head"><h2>How It Works</h2><p>The loop, explained gently.</p></div>
+      <div class="sec-head"><h2>Learn, make, grow</h2><p>Knowledge is something you discover.</p></div>
       <div class="sec-body">
         <div class="grid">
-          <div class="card" style="grid-column:span 4;">
-            <h3>1. Search</h3>
-            <p>Explore the meadow to find parts scattered across the landscape. Some are obvious. Some are hidden. Some are in places the weather put them. Parts go to the warehouse until needed.</p>
-          </div>
-          <div class="card" style="grid-column:span 4;">
-            <h3>2. Match</h3>
-            <p>Blueprint pieces arrive — randomly, at their own pace. Match parts to blueprints to unlock building stages. Wrong parts can be sold; right parts can be sourced from the trader if you've sold them by accident (it happens to everyone).</p>
-          </div>
-          <div class="card" style="grid-column:span 4;">
-            <h3>3. Build</h3>
-            <p>Follow the blueprint. Your hut takes shape piece by piece. Seasons change around it. Weather tests it. A small fire or a summer flood might mean a morning of repairs — but the build is yours, and it persists.</p>
-          </div>
-          <div class="card" style="grid-column:span 6;">
-            <h3>The Warehouse</h3>
-            <p>The one constant in every meadow. Everything you collect goes here. It doesn't flood, it doesn't burn, it doesn't move. Think of it as your anchor — the reason you can wander far and still come home.</p>
-          </div>
-          <div class="card" style="grid-column:span 6;">
-            <h3>The Trader</h3>
-            <p>A visiting trader lets you sell surplus parts for coin, and spend coin on parts you need — or accidentally sold. Not everything is always in stock. Patience helps, as it does with most things in the meadow.</p>
-          </div>
+          <div class="card" style="grid-column:span 4;"><h3>01 &middot; Explore and gather</h3><p>Search woodland, ruins, mineral deposits and the open meadow. Collect wood, stone, reeds, sand, clay and forgotten materials. Discover landmarks and recover fragments of crafting patterns.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>02 &middot; Assemble knowledge</h3><p>Piece together patterns, learn recipes and discover the tools and materials needed to put them into practice. More complex inventions will require more knowledge and interlocking disciplines.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>03 &middot; Build and cultivate</h3><p>Make worktables, tools and shelter. Prepare garden plots, sow seeds, manage moisture and harvest food. Expand your home and workshops as your capabilities grow.</p></div>
+          <div class="card" style="grid-column:span 6;"><h3>04 &middot; Trade and develop</h3><p>The old storehouse provides an early trading point. The planned agricultural economy allows surplus produce to support the purchase of seeds, supplies and equipment. Later, mechanical and powered systems can reduce repetitive maintenance.</p></div>
+          <div class="card" style="grid-column:span 6;"><h3>05 &middot; Rediscover the extraordinary</h3><p>In time, technology extends beyond traditional craftsmanship. The long-term design includes modern machinery, electricity, automation and magical engineering. Each discipline can open new possibilities in others.</p></div>
         </div>
       </div>
     </section>
-
     <section id="features">
-      <div class="sec-head"><h2>Features</h2><p>Everything that makes the meadow feel like yours.</p></div>
+      <div class="sec-head"><h2>A meadow with depth</h2><p>What is playable today and what we are building toward.</p></div>
       <div class="sec-body">
+        <h3 class="group-title">In the current development prototype</h3>
         <div class="grid">
-          <div class="card" style="grid-column:span 4;"><h3>Procedural Meadow</h3><p>Every new game is a fresh 2km world. Different landscape, different part distribution, different feel. Save and return to favourites, or let them go and start again.</p></div>
-          <div class="card" style="grid-column:span 4;"><h3>Blueprint Discovery</h3><p>Blueprints arrive in fragments. You might not know what you're building until the pieces start to fit. The moment of recognition is its own reward.</p></div>
-          <div class="card" style="grid-column:span 4;"><h3>Ambiguous Parts</h3><p>That long handle — is it a hoe or a rake? Parts that look alike can be different things. The meadow keeps you honest and occasionally keeps you guessing.</p></div>
-          <div class="card" style="grid-column:span 4;"><h3>Seasons &amp; Weather</h3><p>Spring rains, summer heat, autumn winds, winter frost. Day and night cycle. Temperature affects comfort. Weather affects the meadow. It all feels like somewhere real.</p></div>
-          <div class="card" style="grid-column:span 4;"><h3>Damage &amp; Repair</h3><p>Fire, lightning, flood, and animals can damage your build. Nothing is catastrophic. Repairs are part of ownership — and there's something satisfying about fixing something you made.</p></div>
-          <div class="card" style="grid-column:span 4;"><h3>The Stream</h3><p>Every meadow has one. It's always nearby, always moving. Not a game mechanic — just the meadow being a meadow. Sit by it. It helps.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Explore a natural landscape</h3><p>A large meadow with rolling terrain, rivers, woodland, ruins and geological deposits. First- and third-person views support different ways to explore.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Persistent crafting and construction</h3><p>Gather materials, assemble tools, discover patterns and build worktables, lanterns and a starter hut. A tool ledger and save system retain important progress.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Living weather and seasons</h3><p>Day and night, temperature, wind, rain, snow, wet ground and soil saturation. Trees and roof shelter influence local exposure.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Starter agriculture</h3><p>Prepare persistent garden plots, sow, water and harvest. Growth responds to temperature, moisture and daylight; harvested produce can supplement food.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Gentle survival</h3><p>Configurable hunger, hydration and stamina. Basic food is accessible and hunger does not kill the player; when enabled, it limits movement rather than ending the game.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Discovery and persistence</h3><p>Find landmarks and record discoveries, recover knowledge, and save and resume your meadow. The prototype includes regression checks for world persistence and crafting.</p></div>
+        </div>
+        <h3 class="group-title">Planned progression</h3>
+        <div class="grid">
+          <div class="card" style="grid-column:span 4;"><h3>Traditional craftsmanship</h3><p>Woodworking, masonry, textiles, metallurgy, food processing, architecture and more specialized tools.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Modern engineering</h3><p>Mechanical power, electrical equipment, refrigeration, precision manufacturing and agricultural automation. The technology tree is not limited to the medieval era.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Worlds beyond the meadow</h3><p>Occasional journeys back to the modern metropolis are planned for later progression, with a believable city going about its own business and mysteries to investigate.</p></div>
         </div>
       </div>
     </section>
-
+    <section id="lorecraft">
+      <div class="sec-head"><h2>Lorecraft</h2><p>The forgotten science of magic.</p></div>
+      <div class="sec-body">
+        <p class="section-intro">Among the remains of an ancient civilization lie magical artifacts whose workings are not yet understood. Most have only a little energy left. A precious few may last much longer, but none offers infinite power. What you choose to use, and what you choose to save, matters.</p>
+        <div class="grid">
+          <div class="card" style="grid-column:span 4;"><h3>Find and uncover</h3><p>Planned devices include finding and excavation wands, magical barrier breakers, meadow-local teleportation and tools for recovering hidden knowledge.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Work with the elements</h3><p>Rain can relieve drought. Fire can cook and warm. Stone can protect and store. The same forces, applied without care, can damage the world. Elemental properties, gems and minerals are part of the planned system of balance.</p></div>
+          <div class="card" style="grid-column:span 4;"><h3>Learn to engineer magic</h3><p>Far into the game, recover the knowledge to make magical tools, reaction rings, workstations, potions, batteries and compatible chargers. Ancient technology and modern engineering may eventually work together.</p></div>
+          <div class="card" style="grid-column:span 12;"><h3>The responsibility of a Caretaker</h3><p>Not everything left behind by the ancient Keepers is safe. Some twisted artifacts and dangerous elementals may need to be neutralized, dismantled or destroyed. The story of the Keepers, and the origin of the knowledge scattered across the meadow, are mysteries to uncover as you play.</p></div>
+        </div>
+        <p class="fineprint">Lorecraft and the wider story are planned features, not part of the verified starter-farming prototype.</p>
+      </div>
+    </section>
     <section id="updates">
-      <div class="sec-head"><h2>Updates</h2><p>Progress notes and quiet milestones.</p></div>
+      <div class="sec-head"><h2>Development updates</h2><p>From prototype to playable alpha.</p></div>
       <div class="sec-body">
         <div class="timeline">
-          <div class="update">
-            <div class="stamp">2026-02</div>
-            <div class="u-body"><b>Project announced</b><p>My Private Meadow enters development at Foxpur Studios. Procedural terrain and blueprint systems in early design.</p></div>
-          </div>
-          <div class="update">
-            <div class="stamp">Soon</div>
-            <div class="u-body"><b>First meadow screenshots</b><p>Early terrain renders and warehouse design concepts.</p></div>
-          </div>
+          <div class="update"><div class="stamp">2026-11-30</div><div class="u-body"><b>R85 &middot; Starter farming verified</b><p>The Windows development build passed automated world, crafting, farming, save/load and exit checks. Persistent plots support planting, watering and harvesting. Rendered client capture also passed; visual polish and hands-on balance testing remain in progress.</p></div></div>
+          <div class="update"><div class="stamp">2026-11-30</div><div class="u-body"><b>R86 &middot; Agricultural economy in development</b><p>Produce sales, seed purchases, empty plot reclamation and garden placement protection have been added to the source. Packaging and acceptance testing are still in progress.</p></div></div>
+          <div class="update"><div class="stamp">2026-11</div><div class="u-body"><b>A broader world of discovery</b><p>Development expanded to persistent resources, construction, equipment, weather, local shelter, farming and a long-term progression across conventional technology and Lorecraft.</p></div></div>
+          <div class="update"><div class="stamp">2026-02</div><div class="u-body"><b>Project announced</b><p>My Private Meadow entered development at Foxpur Studios.</p></div></div>
         </div>
+        <p class="section-intro" style="margin-top:18px;">The game is currently in active development, not yet available for purchase. An independent alpha review and player testing are planned. Public demo timing, launch date and final pricing have not been announced.</p>
       </div>
     </section>
-
     <section id="contact">
-      <div class="sec-head"><h2>Contact</h2><p>Press, collaboration, or "this sounds like exactly what I needed."</p></div>
+      <div class="sec-head"><h2>Contact Foxpur Studios</h2><p>Questions, collaboration and future playtesting.</p></div>
       <div class="sec-body">
-        <form id="contactForm" method="POST" action="#">
-          <div class="field"><label for="name">Name</label><input id="name" name="name" placeholder="Your name" required /></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required /></div>
-          <div class="field full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us what's on your mind. No rush."></textarea></div>
-          <div class="field full" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-            <button class="btn primary" type="submit">Send Message</button>
-            <a class="btn" href="mailto:contact@foxpur-studios.com">Email directly</a>
-          </div>
-          <div class="field full"><p id="formStatus" class="fineprint"></p></div>
-        </form>
+        <p class="section-intro">Interested in My Private Meadow, independent playtesting, or press and collaboration? We'd love to hear from you.</p>
+        <div class="cta-row"><a class="btn primary" href="mailto:contact@foxpur-studios.com?subject=My%20Private%20Meadow">Email Foxpur Studios</a></div>
       </div>
     </section>
-
   </main>
-
   <footer class="wrap">
     <div class="footer-row">
-      <span>© <span id="year"></span> Foxpur Studios</span>
-      <span style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="#about">About</a><a href="#how-it-works">How It Works</a><a href="#features">Features</a><a href="#updates">Updates</a><a href="#contact">Contact</a>
-      </span>
+      <span>&copy; <span id="year"></span> Foxpur Studios</span>
+      <span style="display:flex;gap:12px;flex-wrap:wrap;"><a href="#about">About</a><a href="#how-it-works">Progression</a><a href="#features">Features</a><a href="#lorecraft">Lorecraft</a><a href="#updates">Updates</a><a href="#contact">Contact</a></span>
     </div>
   </footer>
 
@@ -272,9 +248,7 @@
     window.addEventListener("resize",resize,{passive:true});resize();step();
   })();
   document.getElementById("year").textContent=new Date().getFullYear();
-  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener("click",e=>{const t=document.querySelector(a.getAttribute("href"));if(t){e.preventDefault();t.scrollIntoView({behavior:"smooth",block:"start"});}});});
-  const form=document.getElementById("contactForm"),status=document.getElementById("formStatus");
-  form.addEventListener("submit",e=>{if((form.getAttribute("action")||"#").trim()==="#"){e.preventDefault();status.textContent="Form not connected yet — use the email link above.";}});
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener("click",e=>{const target=document.getElementById(a.getAttribute("href").slice(1));if(target){e.preventDefault();target.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});}});});
   </script>
 </body>
 </html>
