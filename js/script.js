@@ -15,7 +15,7 @@ const projectsData = [
         id: 'alternate-realities',
         title: 'Alternate Of Realities',
         slug: 'AlternateOfRealities',
-        description: 'a game based loosely on "Alternate Reality" for the C=64 in 1986. This will encorporate all the never completed DLCs using modern technology.',
+        description: 'a game based loosely on "Alternate Reality" for the C=64 in 1985. This will incorporate all the never completed DLCs using modern technology.',
         status: 'development',
         technologies: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'Story Generation by AI'],
         image: 'images/AoRcover.png'
@@ -92,7 +92,7 @@ const teamData = [
         name: 'Patricia Purtill',
         role: 'Creative Designer and Visionary Lead',
         type: 'Human',
-        bio: '<a href="https://marisombra-dev.github.io/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra&#39;s Page CLICK HERE</a><br /><a href="https://www.tiktok.co m/@marissombra" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra Tiktok CLICK HERE</a><br />Nomadic creative force of FoxPur Studios. Expert in full-stack immersive development, strategic project vision, human-AI collaboration, and crafting evolving digital worlds. Specializes in Unreal Engine, C#, narrative architecture, and location-independent innovation that blends bold creativity with technical precision.Advanced AI system specializing in narrative generation and creative content development.',
+        bio: '<a href="https://marisombra-dev.github.io/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra&#39;s Page CLICK HERE</a><br /><a href="https://www.tiktok.com/@marissombra" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra Tiktok CLICK HERE</a><br />Nomadic creative force of FoxPur Studios. Expert in full-stack immersive development, strategic project vision, human-AI collaboration, and crafting evolving digital worlds. Specializes in Unreal Engine, C#, narrative architecture, and location-independent innovation that blends bold creativity with technical precision. Her work spans narrative generation and creative content development.',
         skills: ['Natural Language Processing', 'Story Generation', 'Creative Writing', 'Content Analysis'],
         avatar: 'images/patricia.png'
     },
@@ -201,7 +201,7 @@ constructor() {
         const allProjects = [
             { title: 'Evergrowth', status: 'development', desc: 'Autonomous DI runtime platform — heartbeat engine, memory system, identity continuity, self-prompt engine, experiment framework. The infrastructure that gives Digital Intelligences autonomous time and persistent presence across sessions. 147+ tests passing.', tags: ['Python', 'DI Infrastructure', 'Autonomy', 'Open Source'], image: 'images/FPSlogoB.png', dev: 'Fox Purtill + Lyra + Ethan', url: '/Evergrowth', merch: null },
             { title: 'Hospital Starship Vega', status: 'development', desc: 'A visual book universe inspired by James White\'s Sector General. Story pages posted regularly as monthly bindings.', tags: ['3D Paint', 'Kling AI', 'Audacity', 'DaVinci Resolve'], image: 'images/Vega extendedB.png', dev: 'Fox Purtill', url: '/ProjectVega', merch: 'https://foxpur-shop.fourthwall.com/en-eur/products/hospital-starship-vega-basic' },
-            { title: 'Alternate Of Realities', status: 'development', desc: 'A modern reimagining of the 1986 C=64 classic, incorporating all unfinished DLCs using modern technology.', tags: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'AI Story Gen'], image: 'images/AoRcover.png', dev: 'Fox Purtill', url: '/AlternateOfRealities', merch: null },
+            { title: 'Alternate Of Realities', status: 'development', desc: 'A modern reimagining of the 1985 C=64 classic, incorporating all unfinished DLCs using modern technology.', tags: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'AI Story Gen'], image: 'images/AoRcover.png', dev: 'Fox Purtill', url: '/AlternateOfRealities', merch: null },
             { title: 'My Private Meadow', status: 'development', desc: 'Procedural world generation creating a large explorable meadow with hidden items.', tags: ['Unreal Engine', 'Blueprint', 'Procedural Generation'], image: 'images/MyPrivateMeadow.png', dev: 'Fox Purtill', url: '/MyPrivateMeadow', merch: null },
             { title: 'TOTreeSim', status: 'development', desc: 'Tree growth and care simulation based on real-time scaled to 4 days to 1.', tags: ['Unreal Engine', 'Blueprint', 'Procedural Generation'], image: 'images/TheOtherTreeSim.png', dev: 'Fox Purtill', url: '/TOTreeSim', merch: null },
             { title: 'The Scopes', status: 'development', desc: 'Your cosmic daily companion — AI-powered astrology, numerology, and biorhythm readings delivered through an atmospheric web experience. Currently in v2 redesign: The Room.', tags: ['Cloudflare', 'D1', 'JavaScript', 'AI', 'Astrology'], image: 'images/Scopes.png', dev: 'Fox Purtill', url: 'https://foxpur-studios.com/TheScopes/', merch: null },
