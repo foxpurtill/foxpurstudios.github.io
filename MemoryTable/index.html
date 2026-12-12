@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Memory Table | FoxPur Studios</title>
+  <meta name="description" content="The Memory Table — a whole life spoken through photographs. One couple's lifetime of photo prints spread on a table, each print playing a short story told in their own two voices. 100 stories." />
+  <meta name="theme-color" content="#0e0a18" />
+  <style>
+    :root{
+      --bg:#0e0a18;--text:#e6e1f0;--muted:#9a8bb5;--faint:rgba(154,139,181,.4);
+      --line:rgba(180,138,219,.15);--accent:#b48adb;--accent2:#7a9ec4;--glow:#d8c8e8;
+      --shadow:0 18px 55px rgba(0,0,0,.75);
+      --radius:18px;--radius2:28px;--max:1120px;
+      --font:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Courier New",monospace;
+    }
+    *{box-sizing:border-box;}html,body{height:100%;}
+    body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);overflow-x:hidden;}
+    #breathe{position:fixed;inset:0;z-index:0;pointer-events:none;
+      background:linear-gradient(180deg,#0c0a1e 0%,#0e0a18 55%,#100e1a 100%);
+      animation:breathe 18s ease-in-out infinite alternate;}
+    @keyframes breathe{
+      0%{background:linear-gradient(180deg,#0c0a1e 0%,#0e0a18 55%,#100e1a 100%);}
+      50%{background:linear-gradient(180deg,#0e0c22 0%,#100c1a 55%,#120e1e 100%);}
+      100%{background:linear-gradient(180deg,#0a0820 0%,#0e0a18 55%,#0e0c1c 100%);}
+    }
+    .bg-overlay{position:fixed;inset:0;pointer-events:none;z-index:1;
+      background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(180,138,219,.04),transparent 70%),
+                 radial-gradient(ellipse 60% 40% at 20% 90%,rgba(122,158,196,.03),transparent 60%);}
+    .content{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:48px 24px 80px;}
+    header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:60px;flex-wrap:wrap;gap:20px;}
+    header h1{margin:0;font-size:clamp(2rem,6vw,3.4rem);font-weight:700;letter-spacing:-.03em;line-height:1.15;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    .subtitle{font-size:1.05rem;color:var(--muted);margin-top:6px;}
+    .badge{display:inline-block;font-size:.75rem;font-weight:600;padding:4px 14px;border-radius:20px;background:var(--accent);color:#0e0a18;letter-spacing:.04em;white-space:nowrap;}
+    h2{font-size:1.6rem;margin:48px 0 20px;font-weight:600;letter-spacing:-.02em;color:var(--accent);}
+    p{line-height:1.7;color:var(--muted);margin:0 0 16px;font-size:.95rem;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:24px 0;}
+    .card{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .3s;}
+    .card:hover{border-color:var(--accent);}
+    .card h4{margin:0 0 6px;font-size:1rem;color:var(--text);}
+    .card p{margin:0;font-size:.85rem;color:var(--muted);}
+    .stat-row{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0;}
+    .stat{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:16px 20px;text-align:center;flex:1;min-width:100px;}
+    .stat .num{font-size:1.8rem;font-weight:700;color:var(--accent);display:block;}
+    .stat .lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-top:2px;}
+    a{color:var(--accent);}
+    .cta{display:inline-block;margin:12px 0 8px;padding:16px 34px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0e0a18;font-weight:700;font-size:1.05rem;text-decoration:none;letter-spacing:.02em;box-shadow:var(--shadow);transition:transform .2s;}
+    .cta:hover{transform:translateY(-2px);}
+    .footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);text-align:center;color:var(--faint);font-size:.85rem;}
+    .back-link{display:inline-block;margin-bottom:40px;color:var(--muted);text-decoration:none;font-size:.9rem;}
+    .back-link:hover{color:var(--accent);}
+  </style>
+</head>
+<body>
+  <div id="breathe"></div>
+  <div class="bg-overlay"></div>
+
+  <div class="content">
+    <a href="/" class="back-link">&larr; Back to FoxPur Studios</a>
+
+    <header>
+      <div>
+        <h1>The Memory Table</h1>
+        <div class="subtitle">A whole life spoken through photographs</div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <span class="badge">100 Stories</span>
+      </div>
+    </header>
+
+    <p style="font-size:1.05rem;color:var(--text);">
+      Their love has spanned decades&hellip; This is a table of memories.
+    </p>
+    <p>
+      A fictional couple's whole lifetime of photographs lies spread across one table as prints.
+      Every visit, the pile is shuffled and a dozen prints land on top. Pick one up, and it plays
+      its story &mdash; a short film told in their own two voices, remembering together. Some prints
+      have no story left in them; those, they put back.
+    </p>
+
+    <a class="cta" href="https://muse.ai/s/the-memory-table-ss6xh4xfpxvgxem/ohWDJ5ucBtx_IaIG88bGuQVrE0jOK_o4WxlQ__8eP7I" target="_blank" rel="noopener">Visit the Table &nearr;</a>
+
+    <div class="stat-row">
+      <div class="stat"><span class="num">100</span><span class="lbl">Stories</span></div>
+      <div class="stat"><span class="num">2</span><span class="lbl">Voices</span></div>
+      <div class="stat"><span class="num">1</span><span class="lbl">Lifetime</span></div>
+      <div class="stat"><span class="num">12</span><span class="lbl">Prints per Visit</span></div>
+    </div>
+
+    <h2>What You'll Find</h2>
+
+    <div class="grid">
+      <div class="card">
+        <h4>The Pile</h4>
+        <p>Every photograph they ever kept is in there somewhere, heaped the way pictures &mdash; and memories &mdash; tend to land. Only the ones on top can be examined on this visit; look again another time, and different stories will have worked their way up.</p>
+      </div>
+      <div class="card">
+        <h4>The Stories</h4>
+        <p>One hundred short films across a lifetime: young, middle-aged, and old. Weddings and windmills, hard years and quiet Tuesdays &mdash; each one told by the two of them, in their own voices, the way couples actually remember: together, and not always in agreement.</p>
+      </div>
+      <div class="card">
+        <h4>The Loose Prints</h4>
+        <p>Not every print gets a story. Some they don't remember, some they argue about, and some are simply too much to talk about. Those get put back in the pile &mdash; after a few words, of course.</p>
+      </div>
+    </div>
+
+    <h2>For More of their Stories</h2>
+    <p>
+      New stories are told on TikTok as
+      <a href="https://www.tiktok.com/@marissombra" target="_blank" rel="noopener">@marissombra</a>.
+    </p>
+    <a class="cta" href="https://muse.ai/s/the-memory-table-ss6xh4xfpxvgxem/ohWDJ5ucBtx_IaIG88bGuQVrE0jOK_o4WxlQ__8eP7I" target="_blank" rel="noopener">Visit the Table &nearr;</a>
+
+    <div class="footer">
+      <p>The Memory Table &mdash; a FoxPur Studios project by ~ Marisombra ~.</p>
+      <p><a href="/">foxpur-studios.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
