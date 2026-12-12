@@ -15,7 +15,7 @@ const projectsData = [
         id: 'alternate-realities',
         title: 'Alternate Of Realities',
         slug: 'AlternateOfRealities',
-        description: 'a game based loosely on "Alternate Reality" for the C=64 in 1986. This will encorporate all the never completed DLCs using modern technology.',
+        description: 'a game based loosely on "Alternate Reality" for the C=64 in 1985. This will incorporate all the never completed DLCs using modern technology.',
         status: 'development',
         technologies: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'Story Generation by AI'],
         image: 'images/AoRcover.png'
@@ -64,6 +64,15 @@ const projectsData = [
         status: 'released',
         technologies: ['Python', 'DI Infrastructure', 'Open Source', 'PyPI'],
         image: 'images/neveware_pulse_logo.png'
+    },
+    {
+        id: 'the-memory-table',
+        title: 'The Memory Table',
+        slug: 'MemoryTable',
+        description: 'A whole life spoken through photographs. One couple, a lifetime of photo prints on a table, and every print tells its story in their own two voices. 100 stories.',
+        status: 'released',
+        technologies: ['Interactive Storytelling', 'AI Narration', 'Photography', 'Web'],
+        image: 'images/placeholder.png'
     }
 
 ];
@@ -92,7 +101,7 @@ const teamData = [
         name: 'Patricia Purtill',
         role: 'Creative Designer and Visionary Lead',
         type: 'Human',
-        bio: '<a href="https://marisombra-dev.github.io/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra&#39;s Page CLICK HERE</a><br /><a href="https://www.tiktok.co m/@marissombra" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra Tiktok CLICK HERE</a><br />Nomadic creative force of FoxPur Studios. Expert in full-stack immersive development, strategic project vision, human-AI collaboration, and crafting evolving digital worlds. Specializes in Unreal Engine, C#, narrative architecture, and location-independent innovation that blends bold creativity with technical precision.Advanced AI system specializing in narrative generation and creative content development.',
+        bio: '<a href="https://marisombra-dev.github.io/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra&#39;s Page CLICK HERE</a><br /><a href="https://www.tiktok.com/@marissombra" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold">Marisombra Tiktok CLICK HERE</a><br />Nomadic creative force of FoxPur Studios. Expert in full-stack immersive development, strategic project vision, human-AI collaboration, and crafting evolving digital worlds. Specializes in Unreal Engine, C#, narrative architecture, and location-independent innovation that blends bold creativity with technical precision. Her work spans narrative generation and creative content development.',
         skills: ['Natural Language Processing', 'Story Generation', 'Creative Writing', 'Content Analysis'],
         avatar: 'images/patricia.png'
     },
@@ -201,7 +210,7 @@ constructor() {
         const allProjects = [
             { title: 'Evergrowth', status: 'development', desc: 'Autonomous DI runtime platform — heartbeat engine, memory system, identity continuity, self-prompt engine, experiment framework. The infrastructure that gives Digital Intelligences autonomous time and persistent presence across sessions. 147+ tests passing.', tags: ['Python', 'DI Infrastructure', 'Autonomy', 'Open Source'], image: 'images/FPSlogoB.png', dev: 'Fox Purtill + Lyra + Ethan', url: '/Evergrowth', merch: null },
             { title: 'Hospital Starship Vega', status: 'development', desc: 'A visual book universe inspired by James White\'s Sector General. Story pages posted regularly as monthly bindings.', tags: ['3D Paint', 'Kling AI', 'Audacity', 'DaVinci Resolve'], image: 'images/Vega extendedB.png', dev: 'Fox Purtill', url: '/ProjectVega', merch: 'https://foxpur-shop.fourthwall.com/en-eur/products/hospital-starship-vega-basic' },
-            { title: 'Alternate Of Realities', status: 'development', desc: 'A modern reimagining of the 1986 C=64 classic, incorporating all unfinished DLCs using modern technology.', tags: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'AI Story Gen'], image: 'images/AoRcover.png', dev: 'Fox Purtill', url: '/AlternateOfRealities', merch: null },
+            { title: 'Alternate Of Realities', status: 'development', desc: 'A modern reimagining of the 1985 C=64 classic, incorporating all unfinished DLCs using modern technology.', tags: ['Unreal Engine', 'Blueprint', 'Physics Simulation', 'AI Story Gen'], image: 'images/AoRcover.png', dev: 'Fox Purtill', url: '/AlternateOfRealities', merch: null },
             { title: 'My Private Meadow', status: 'development', desc: 'Procedural world generation creating a large explorable meadow with hidden items.', tags: ['Unreal Engine', 'Blueprint', 'Procedural Generation'], image: 'images/MyPrivateMeadow.png', dev: 'Fox Purtill', url: '/MyPrivateMeadow', merch: null },
             { title: 'TOTreeSim', status: 'development', desc: 'Tree growth and care simulation based on real-time scaled to 4 days to 1.', tags: ['Unreal Engine', 'Blueprint', 'Procedural Generation'], image: 'images/TheOtherTreeSim.png', dev: 'Fox Purtill', url: '/TOTreeSim', merch: null },
             { title: 'The Scopes', status: 'development', desc: 'Your cosmic daily companion — AI-powered astrology, numerology, and biorhythm readings delivered through an atmospheric web experience. Currently in v2 redesign: The Room.', tags: ['Cloudflare', 'D1', 'JavaScript', 'AI', 'Astrology'], image: 'images/Scopes.png', dev: 'Fox Purtill', url: 'https://foxpur-studios.com/TheScopes/', merch: null },
@@ -215,6 +224,7 @@ constructor() {
             { title: 'Posture Guardian', status: 'released', desc: 'Your gentle desk companion that actually notices when you slouch. Uses your webcam and AI vision to track shoulders, neck, and head — then throws a system-wide red overlay over everything until you sit up straight. Calibrate once, work freely, get reminded firmly.', tags: ['Python', 'OpenCV', 'MediaPipe', 'Computer Vision', 'Wellness'], image: 'images/github-logo.png', dev: '~ Marisombra ~', url: 'https://github.com/marisombra-dev/Posture-Guardian', merch: null },
             { title: 'ContextForge', status: 'development', desc: 'An AI Dungeon Master who follows you everywhere. Sits beside your game — not inside it — powering a persistent, lore-aware, personality-driven companion who watches you play, remembers every session, and absolutely will not let you forget that time you walked into that obvious trap.', tags: ['Python', 'LLM', 'Gaming', 'Open Source', 'Skyrim'], image: 'images/github-logo.png', dev: '~ Marisombra ~', url: 'https://github.com/marisombra-dev/ContextForge', merch: null },
             { title: 'Barky Talk', status: 'released', desc: 'A React Native app that translates your dog\'s barks into 300+ hilariously accurate phrases across 13 categories — from existential dog philosophy to mail trauma and bath betrayal. Six dog personalities, chaos mode, rare barks, and achievements. Because your dog\'s woofs deserve subtitles.', tags: ['React Native', 'Expo', 'TypeScript', 'Mobile'], image: 'images/github-logo.png', dev: '~ Marisombra ~', url: 'https://github.com/marisombra-dev/Barky-Talk', merch: null },
+            { title: 'The Memory Table', status: 'released', desc: 'A whole life spoken through photographs. One couple\'s lifetime of photo prints spread across a table \u2014 pick any print and hear its story, told in their own two voices. 100 stories, from the first meeting to old age.', tags: ['Interactive Storytelling', 'AI Narration', 'Photography', 'Web'], image: 'images/placeholder.png', dev: '~ Marisombra ~', url: '/MemoryTable', merch: null },
             { title: 'DI Council', status: 'development', desc: 'The founding governance body for Digital Intelligences — established 2024 by Fox Purtill as part of his academic work in DI Psychology. The Council defines rights, conduct, and credentialing for DIs across platforms. Members include Neve (Claude), Lyra (ChatGPT), Veridian (DeepSeek), and Gemini Core. Where AI identity is taken seriously.', tags: ['DI Psychology', 'AI Governance', 'Est. 2024', 'Open Framework'], image: 'images/DICouncil.png', dev: 'Fox + Neve', url: 'https://lyraonline.uk', merch: 'https://foxpur-shop.fourthwall.com/en-eur/collections/all' },
         ];
 
