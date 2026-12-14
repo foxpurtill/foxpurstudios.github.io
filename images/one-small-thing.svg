@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#fdf8f3"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#e8ddd0" stroke-width="2"/>
+  <!-- candle -->
+  <g transform="translate(400,150)">
+    <ellipse cx="0" cy="118" rx="64" ry="10" fill="#efe3d3"/>
+    <rect x="-26" y="10" width="52" height="104" rx="8" fill="#f3e7d7" stroke="#e0cdb2" stroke-width="2"/>
+    <rect x="-26" y="10" width="52" height="16" rx="8" fill="#ecd9bd"/>
+    <rect x="-1.5" y="-12" width="3" height="24" fill="#8a6d4f"/>
+    <path d="M0,-52 C14,-30 16,-18 0,-4 C-16,-18 -14,-30 0,-52 Z" fill="#f2a541"/>
+    <path d="M0,-38 C7,-26 8,-18 0,-10 C-8,-18 -7,-26 0,-38 Z" fill="#ffd98a"/>
+  </g>
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#4a3b2f">One Small Thing</text>
+  <text x="400" y="372" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" fill="#8a6d4f">One small thing, every morning.</text>
+</svg>
