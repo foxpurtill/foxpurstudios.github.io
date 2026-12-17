@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Make Your Own Memory Table | FoxPur Studios</title>
-  <meta name="description" content="The Memory Table app: turn your own photographs and stories into a table of prints that speak, in two voices. Everything happens on your computer. Your first 5 memories are free." />
+  <meta name="description" content="The Memory Table app: turn your own photographs and stories into a table of prints that speak in your own voice. Everything happens on your computer. Your first 5 memories are free." />
   <meta name="theme-color" content="#0e0a18" />
   <style>
     :root{
@@ -45,10 +45,12 @@
     .cta{display:inline-block;margin:12px 0 8px;padding:16px 34px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0e0a18;font-weight:700;font-size:1.05rem;text-decoration:none;letter-spacing:.02em;box-shadow:var(--shadow);transition:transform .2s;border:none;cursor:pointer;font-family:var(--font);}
     .cta:hover{transform:translateY(-2px);}
     .hero-img{width:100%;max-width:880px;display:block;margin:4px auto 24px;border-radius:var(--radius);box-shadow:var(--shadow);}
-    .signup{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:18px 0 6px;}
-    .signup input{flex:1;min-width:260px;padding:15px 20px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);font-size:1rem;font-family:var(--font);}
-    .signup input:focus{outline:2px solid var(--accent);outline-offset:2px;}
-    .form-note{font-size:.85rem;color:var(--faint);min-height:1.2em;}
+    .small-note{font-size:.85rem;color:var(--faint);}
+    .buy-list{list-style:none;margin:18px 0;padding:0;max-width:560px;}
+    .buy-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;margin:0 0 10px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--radius);}
+    .buy-list strong{color:var(--text);font-size:.95rem;}
+    .buy-btn{flex:none;padding:9px 22px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#0e0a18;font-weight:700;font-size:.9rem;text-decoration:none;}
+    .buy-btn:hover{transform:translateY(-1px);}
     .footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);text-align:center;color:var(--faint);font-size:.85rem;}
     .back-link{display:inline-block;margin-bottom:22px;color:var(--muted);text-decoration:none;font-size:.9rem;}
     .back-link:hover{color:var(--accent);}
@@ -64,10 +66,10 @@
     <header>
       <div>
         <h1>Make Your Own Memory Table</h1>
-        <div class="subtitle">Your photographs. Your stories. Told in two voices.</div>
+        <div class="subtitle">Your photographs. Your stories. Told in your own voice.</div>
       </div>
       <div style="display:flex;gap:10px;align-items:center;">
-        <span class="badge">Coming Soon</span>
+        <span class="badge">Free Download</span>
       </div>
     </header>
 
@@ -92,7 +94,7 @@
       </div>
       <div class="card">
         <h4>3. Hear it told</h4>
-        <p>The app shapes your answers into a short exchange between two voices and reads it over your photograph. Nothing is final until you say so: edit any line first, in your own words. Your wording always wins. Then the print goes on your table, face down among the others, waiting to be turned over.</p>
+        <p>You record one short passage, once, and the app learns your voice from it. Your stories are then told back to you in that voice, over your photograph. Nothing is final until you say so: edit any line first, in your own words. Your wording always wins. Then the print goes on your table, face down among the others, waiting to be turned over.</p>
       </div>
     </div>
 
@@ -101,11 +103,6 @@
       Your photographs stay on your machine. Your stories stay on your machine. The voices are
       generated on your machine. There is no account to make, no cloud your family pictures pass
       through, nothing uploaded anywhere. The table is yours the way a shoebox of prints is yours.
-    </p>
-    <p>
-      One honest exception, only if you choose it: if you have your own ElevenLabs account, you can
-      connect it for premium voices. That sends the <em>story text</em> to be voiced. It never sends
-      a photograph, in any mode, ever. It is off unless you turn it on.
     </p>
 
     <h2>What You Get</h2>
@@ -116,30 +113,63 @@
       </div>
       <div class="card">
         <h4>First 5 memories free</h4>
-        <p>A full table is a single one-time payment. No subscription, no monthly anything.</p>
+        <p>Five memories, free, told in your own voice. Licence keys make room for more after that, each a single one-time payment. No subscription, no monthly anything.</p>
       </div>
       <div class="card">
-        <h4>Windows and Mac</h4>
-        <p>Large, calm, readable design, made for the people whose stories these usually are.</p>
+        <h4>Windows, for now</h4>
+        <p>A Mac version needs a Mac to build on, and we would rather say that plainly than promise one. Large, calm, readable design, made for the people whose stories these usually are.</p>
       </div>
     </div>
 
-    <h2>Where It Stands</h2>
+    <h2>Get The Memory Table</h2>
     <p>
-      The app is being built now. Before it goes on sale, this page will carry a sample table made
-      entirely on an ordinary home computer, so you can hear exactly what your table will sound
-      like before you decide anything. No surprises.
+      The app is a free download for Windows. Your first five memories are
+      free, with your own voice telling them, and nothing you make ever leaves
+      your computer.
+    </p>
+    <a class="cta" href="https://github.com/marisombra-dev/the-memory-table/releases/latest/download/The-Memory-Table-Setup.exe">Download for Windows</a>
+    <p class="small-note">
+      Windows may ask whether you trust the installer, because it does not
+      carry a publisher certificate yet. It is the same file either way, and
+      its checksum is published beside it for anyone who wants to check.
+    </p>
+    <p>When your table fills up, a licence key makes room for more:</p>
+    <ul class="buy-list">
+      <li><strong>10 more memories: $5</strong><a class="buy-btn" href="https://buy.stripe.com/dRmdR8fyR0qMbH3eQk6oo02">Buy</a></li>
+      <li><strong>25 more memories: $10</strong><a class="buy-btn" href="https://buy.stripe.com/14AfZgdqJ6Pa7qN5fK6oo03">Buy</a></li>
+      <li><strong>35 more memories: $12</strong><a class="buy-btn" href="https://buy.stripe.com/7sY9AS1I1c9u5iF0Zu6oo04">Buy</a></li>
+      <li><strong>An unlimited table: $25</strong><a class="buy-btn" href="https://buy.stripe.com/3cI8wO3Q9ehC3ax4bG6oo01">Buy</a></li>
+    </ul>
+    <p>
+      Every memory you will ever make, for about the price of one month of
+      an AI subscription, paid once, is simply a sensible choice.
     </p>
     <p>
-      Leave your email and we will write to you once, when it is ready. Nothing before, nothing
-      after, no newsletter.
+      Each key is a one-time purchase. No subscription, nothing monthly.
+      Paying takes you straight to your key; paste it into the app under
+      About and credits, in &ldquo;Make room on your table&rdquo;, and your table grows
+      on the spot.
     </p>
-
-    <form class="signup" id="waitlist-form" novalidate>
-      <input type="email" id="waitlist-email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" />
-      <button class="cta" type="submit" id="waitlist-button">Tell me when it's ready</button>
-    </form>
-    <p class="form-note" id="waitlist-note" role="status"></p>
+    <p class="small-note">
+      Payments are handled by Stripe under our One Small Thing account, so
+      the receipt for your key will say One Small Thing.
+    </p>
+    <p>
+      And nothing is wasted if a memory does not turn out the way you hoped.
+      If there is one you decide not to keep, just delete it and make another
+      in its place. Deleted memories do not count against the ones you have
+      bought, so a first try that goes wrong costs you nothing.
+    </p>
+    <p>
+      A key also makes an easy gift. Buy one for someone whose stories you
+      love, and when your key arrives you can turn it into a printable gift
+      card, ready to put in an envelope. It works on their table, in their
+      voice.
+    </p>
+    <p>
+      One honest note: today the app runs on Windows. A Mac version needs a
+      Mac to build on, and we would rather say that plainly than promise one.
+    </p>
 
     <div class="footer">
       <p>The Memory Table &mdash; a FoxPur Studios project by ~ Marisombra ~.</p>
@@ -147,50 +177,5 @@
     </div>
   </div>
 
-  <script>
-    // Waitlist endpoint (Cloudflare Worker "mt-waitlist").
-    // Until this is set to the deployed Worker URL, the form stays disabled
-    // and says so plainly: no fake signups.
-    var WAITLIST_ENDPOINT = "https://mt-waitlist.patti3367.workers.dev";
-    (function () {
-      var form = document.getElementById('waitlist-form');
-      var email = document.getElementById('waitlist-email');
-      var button = document.getElementById('waitlist-button');
-      var note = document.getElementById('waitlist-note');
-      if (!WAITLIST_ENDPOINT) {
-        email.disabled = true;
-        button.disabled = true;
-        button.style.opacity = '.55';
-        button.style.cursor = 'default';
-        note.textContent = 'Signups open in a few days. Thank you for your patience.';
-        return;
-      }
-      form.addEventListener('submit', function (ev) {
-        ev.preventDefault();
-        var value = (email.value || '').trim();
-        if (!value || value.indexOf('@') < 1) {
-          note.textContent = 'That email address does not look complete yet.';
-          return;
-        }
-        button.disabled = true;
-        note.textContent = 'One moment...';
-        fetch(WAITLIST_ENDPOINT + '/subscribe', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: value })
-        }).then(function (r) {
-          if (!r.ok) throw new Error('bad response');
-          return r.json();
-        }).then(function () {
-          note.textContent = 'Thank you. You are on the list, and we will write once, when it is ready.';
-          email.value = '';
-        }).catch(function () {
-          note.textContent = 'Something went wrong just now. Please try again in a little while.';
-        }).finally(function () {
-          button.disabled = false;
-        });
-      });
-    })();
-  </script>
 </body>
 </html>
